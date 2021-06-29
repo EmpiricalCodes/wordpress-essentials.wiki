@@ -24,4 +24,7 @@ List of settings available in the plugin.
   * define( 'WP_DEBUG_DISPLAY', true );
   * define( 'WP_LOCAL_DEV', true ); // Magic switch for local dev
 
+* Custom Funtionality
+  * Allow certain Roles to see access wp-admin area and admin bar
+
 > Resouce : https://gist.github.com/MikeNGarrett/e20d77ca8ba4ae62adf5 
