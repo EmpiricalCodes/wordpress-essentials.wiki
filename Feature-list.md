@@ -24,7 +24,10 @@ List of settings available in the plugin.
   * define( 'WP_DEBUG_DISPLAY', true );
   * define( 'WP_LOCAL_DEV', true ); // Magic switch for local dev
 
-* Custom Funtionality
+* Custom Funtionality (With toggle functionality having domain name.)
   * Allow certain Roles to see access wp-admin area and admin bar
+  * Add GTM
+  * Add Google Analytics
+  * 
 
 > Resouce : https://gist.github.com/MikeNGarrett/e20d77ca8ba4ae62adf5 
